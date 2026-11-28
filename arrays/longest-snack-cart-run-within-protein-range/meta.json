@@ -1,0 +1,12 @@
+{
+  "title": "Longest Snack Cart Run Within Protein Range",
+  "slug": "longest-snack-cart-run-within-protein-range",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Sliding Window",
+    "Monotonic Queue"
+  ],
+  "generatedAt": "2026-11-28T20:00:47.9843374+00:00"
+}
