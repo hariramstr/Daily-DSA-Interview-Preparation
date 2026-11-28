@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Restore a Chord Progression with Key Changes",
+  "slug": "minimum-cost-to-restore-a-chord-progression-with-key-changes",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "tags": [
+    "dynamic-programming",
+    "prefix-sums",
+    "partition-dp"
+  ],
+  "generatedAt": "2026-11-28T20:00:35.7629971+00:00"
+}

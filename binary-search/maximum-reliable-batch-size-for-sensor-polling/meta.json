@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Reliable Batch Size for Sensor Polling",
+  "slug": "maximum-reliable-batch-size-for-sensor-polling",
+  "topic": "Binary Search",
+  "difficulty": "Medium",
+  "tags": [
+    "Binary Search",
+    "Array",
+    "Dynamic Programming"
+  ],
+  "generatedAt": "2026-11-28T20:01:02.8553063+00:00"
+}
