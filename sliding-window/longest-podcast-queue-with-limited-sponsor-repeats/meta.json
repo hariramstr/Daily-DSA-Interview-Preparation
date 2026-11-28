@@ -1,0 +1,12 @@
+{
+  "title": "Longest Podcast Queue With Limited Sponsor Repeats",
+  "slug": "longest-podcast-queue-with-limited-sponsor-repeats",
+  "topic": "Sliding Window",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-11-28T20:00:54.075165+00:00"
+}
