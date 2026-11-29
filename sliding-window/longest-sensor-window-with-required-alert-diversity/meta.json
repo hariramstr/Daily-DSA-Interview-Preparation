@@ -1,0 +1,12 @@
+{
+  "title": "Longest Sensor Window With Required Alert Diversity",
+  "slug": "longest-sensor-window-with-required-alert-diversity",
+  "topic": "Sliding Window",
+  "difficulty": "Hard",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-11-29T20:00:46.4869394+00:00"
+}

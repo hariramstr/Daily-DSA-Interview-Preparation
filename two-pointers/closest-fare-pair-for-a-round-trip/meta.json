@@ -1,0 +1,12 @@
+{
+  "title": "Closest Fare Pair for a Round Trip",
+  "slug": "closest-fare-pair-for-a-round-trip",
+  "topic": "Two Pointers",
+  "difficulty": "Medium",
+  "tags": [
+    "Two Pointers",
+    "Sorted Array",
+    "Greedy"
+  ],
+  "generatedAt": "2026-11-29T20:00:34.4218676+00:00"
+}
