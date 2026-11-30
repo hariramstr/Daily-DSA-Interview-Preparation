@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Signposts to Mark Every Trail Junction",
+  "slug": "minimum-signposts-to-mark-every-trail-junction",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "DFS",
+    "Greedy"
+  ],
+  "generatedAt": "2026-11-30T20:01:08.5658273+00:00"
+}
