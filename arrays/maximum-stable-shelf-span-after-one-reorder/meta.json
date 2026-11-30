@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Stable Shelf Span After One Reorder",
+  "slug": "maximum-stable-shelf-span-after-one-reorder",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Greedy",
+    "Run Length Encoding"
+  ],
+  "generatedAt": "2026-11-30T20:00:47.5393993+00:00"
+}
