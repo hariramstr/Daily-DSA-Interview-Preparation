@@ -1,0 +1,12 @@
+{
+  "title": "Longest Export Queue With Per-File-Type Cooling Gap",
+  "slug": "longest-export-queue-with-per-file-type-cooling-gap",
+  "topic": "Sliding Window",
+  "difficulty": "Hard",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-12-01T20:00:56.9532129+00:00"
+}
