@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Energy to Read Consecutive Chapters",
+  "slug": "minimum-energy-to-read-consecutive-chapters",
+  "topic": "Dynamic Programming",
+  "difficulty": "Easy",
+  "tags": [
+    "dynamic-programming",
+    "array",
+    "1d-dp"
+  ],
+  "generatedAt": "2026-12-01T20:01:11.7168508+00:00"
+}
