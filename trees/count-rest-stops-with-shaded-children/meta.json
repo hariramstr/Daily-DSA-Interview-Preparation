@@ -1,0 +1,12 @@
+{
+  "title": "Count Rest Stops With Shaded Children",
+  "slug": "count-rest-stops-with-shaded-children",
+  "topic": "Trees",
+  "difficulty": "Easy",
+  "tags": [
+    "Trees",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "generatedAt": "2026-12-01T20:01:02.2210938+00:00"
+}
