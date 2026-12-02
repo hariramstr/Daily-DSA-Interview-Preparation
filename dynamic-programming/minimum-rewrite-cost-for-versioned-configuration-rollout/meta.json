@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Rewrite Cost for Versioned Configuration Rollout",
+  "slug": "minimum-rewrite-cost-for-versioned-configuration-rollout",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "tags": [
+    "dynamic-programming",
+    "string",
+    "rolling-hash"
+  ],
+  "generatedAt": "2026-12-02T20:01:03.6018777+00:00"
+}
