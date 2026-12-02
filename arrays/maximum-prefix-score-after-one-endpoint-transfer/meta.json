@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Prefix Score After One Endpoint Transfer",
+  "slug": "maximum-prefix-score-after-one-endpoint-transfer",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Prefix Sum",
+    "Greedy"
+  ],
+  "generatedAt": "2026-12-02T20:00:53.8949292+00:00"
+}
