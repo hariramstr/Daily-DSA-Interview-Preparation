@@ -1,0 +1,12 @@
+{
+  "title": "Longest Snack Cart Run Within Allergy Limit",
+  "slug": "longest-snack-cart-run-within-allergy-limit",
+  "topic": "Sliding Window",
+  "difficulty": "Easy",
+  "tags": [
+    "sliding-window",
+    "two-pointers",
+    "array"
+  ],
+  "generatedAt": "2026-12-03T20:01:00.6678417+00:00"
+}

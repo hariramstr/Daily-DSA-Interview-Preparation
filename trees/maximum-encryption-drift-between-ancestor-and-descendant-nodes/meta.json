@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Encryption Drift Between Ancestor and Descendant Nodes",
+  "slug": "maximum-encryption-drift-between-ancestor-and-descendant-nodes",
+  "topic": "Trees",
+  "difficulty": "Hard",
+  "tags": [
+    "Trees",
+    "DFS",
+    "Ancestor-Descendant"
+  ],
+  "generatedAt": "2026-12-03T20:00:54.6940887+00:00"
+}
