@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Consecutive Free Lockers After One Reassignment",
+  "slug": "maximum-consecutive-free-lockers-after-one-reassignment",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Greedy",
+    "Prefix Maximum"
+  ],
+  "generatedAt": "2026-12-04T20:00:48.9501132+00:00"
+}
