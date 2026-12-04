@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Schedule Factory Shifts With Overtime Coupons",
+  "slug": "minimum-cost-to-schedule-factory-shifts-with-overtime-coupons",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "tags": [
+    "Dynamic Programming",
+    "State Compression",
+    "Resource Management"
+  ],
+  "generatedAt": "2026-12-04T20:00:41.6143526+00:00"
+}
