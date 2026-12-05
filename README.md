@@ -22,12 +22,12 @@ Each problem folder contains:
 
 | Total Problems | Easy 🟢 | Medium 🟡 | Hard 🔴 |
 |:--------------:|:-------:|:---------:|:-------:|
-| **775** | 140 | 408 | 227 |
+| **777** | 140 | 409 | 228 |
 
 ## 🆕 Latest Problems
 
-- [Minimum Cost to Schedule Factory Shifts With Overtime Coupons](dynamic-programming/minimum-cost-to-schedule-factory-shifts-with-overtime-coupons/) 🔴 Hard — *Dynamic Programming*
-- [Maximum Consecutive Free Lockers After One Reassignment](arrays/maximum-consecutive-free-lockers-after-one-reassignment/) 🟡 Medium — *Arrays*
+- [Maximum Delay Between Ancestor and Descendant Checkpoints](trees/maximum-delay-between-ancestor-and-descendant-checkpoints-1796500832/) 🟡 Medium — *Trees*
+- [Minimum Dock Extensions to Load All Crates](two-pointers/minimum-dock-extensions-to-load-all-crates/) 🔴 Hard — *Two Pointers*
 
 ## 📋 All Problems
 
@@ -727,87 +727,89 @@ Each problem folder contains:
 | 692 | [Longest Zigzag Turn Path in a Binary Tree](trees/longest-zigzag-turn-path-in-a-binary-tree/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
 | 693 | [Maximum Alternating Level Sum in a Binary Tree](trees/maximum-alternating-level-sum-in-a-binary-tree/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
 | 694 | [Maximum Delay Between Ancestor and Descendant Checkpoints](trees/maximum-delay-between-ancestor-and-descendant-checkpoints/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
-| 695 | [Maximum Root-to-Leaf Budget With One Department Freeze](trees/maximum-root-to-leaf-budget-with-one-department-freeze/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
-| 696 | [Minimum Cameras to Monitor a Facility Tree](trees/minimum-cameras-to-monitor-a-facility-tree/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
-| 697 | [Minimum Relabels to Sort a Binary Tree by Level](trees/minimum-relabels-to-sort-a-binary-tree-by-level/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
-| 698 | [Minimum Signposts to Mark Every Trail Junction](trees/minimum-signposts-to-mark-every-trail-junction/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
-| 699 | [Minimum Swaps to Sort Values Within Each Tree Level](trees/minimum-swaps-to-sort-values-within-each-tree-level/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
-| 700 | [Maximum Emergency Detour Sum in a Hazard Tree](trees/maximum-emergency-detour-sum-in-a-hazard-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 701 | [Maximum Encryption Drift Between Ancestor and Descendant Nodes](trees/maximum-encryption-drift-between-ancestor-and-descendant-nodes/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 702 | [Maximum Inherited Budget After One Department Freeze](trees/maximum-inherited-budget-after-one-department-freeze/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 703 | [Maximum Path Score With One Blocked Subtree Bypass](trees/maximum-path-score-with-one-blocked-subtree-bypass/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 704 | [Maximum Recovered Signal by Cutting One Corrupted Branch](trees/maximum-recovered-signal-by-cutting-one-corrupted-branch/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 705 | [Maximum Rollback Gain in a Version Tree](trees/maximum-rollback-gain-in-a-version-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 706 | [Maximum Secure Relay Score in a Permission Tree](trees/maximum-secure-relay-score-in-a-permission-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 707 | [Maximum Secure Routing Score in a Labeled Tree](trees/maximum-secure-routing-score-in-a-labeled-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 708 | [Maximum Toll Collected by Closing One Ancestral Gate](trees/maximum-toll-collected-by-closing-one-ancestral-gate/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 709 | [Minimum Relabels for Heap-Ordered Binary Tree](trees/minimum-relabels-for-heap-ordered-binary-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 710 | [Minimum Relabels to Make Root Paths Increasing](trees/minimum-relabels-to-make-root-paths-increasing/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 711 | [Minimum Relay Upgrades to Stabilize a Signal Tree](trees/minimum-relay-upgrades-to-stabilize-a-signal-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 712 | [Minimum Relays to Seal a Firebreak Tree](trees/minimum-relays-to-seal-a-firebreak-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 713 | [Minimum Relays to Secure Every Root-to-Leaf Route](trees/minimum-relays-to-secure-every-root-to-leaf-route/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
-| 714 | [Prefix Replacement Suggestions](tries/prefix-replacement-suggestions/) | [Tries](tries/) | 🟡 Medium | C# · Python · Java |
-| 715 | [Wildcard Query Frequency in Log Stream](tries/wildcard-query-frequency-in-log-stream/) | [Tries](tries/) | 🔴 Hard | C# · Python · Java |
-| 716 | [Count Bookend Pairs Under Shelf Length](two-pointers/count-bookend-pairs-under-shelf-length/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
-| 717 | [Count Page Pairs Within Reading Difference](two-pointers/count-page-pairs-within-reading-difference/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
-| 718 | [Match Guests to Spare Umbrellas](two-pointers/match-guests-to-spare-umbrellas/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
-| 719 | [Pair Contestants for a Canoe Ride](two-pointers/pair-contestants-for-a-canoe-ride/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
-| 720 | [Pair Fruits by Combined Freshness Score](two-pointers/pair-fruits-by-combined-freshness-score/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
-| 721 | [Pair Hikers for a Narrow Bridge](two-pointers/pair-hikers-for-a-narrow-bridge/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
-| 722 | [Pair Kayaks for a Calm River](two-pointers/pair-kayaks-for-a-calm-river/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
-| 723 | [Pair Students for a Tandem Study Desk](two-pointers/pair-students-for-a-tandem-study-desk/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
-| 724 | [Closest Badge Pair Across Two Sorted Gates](two-pointers/closest-badge-pair-across-two-sorted-gates/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 725 | [Closest Fare Pair for a Round Trip](two-pointers/closest-fare-pair-for-a-round-trip/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 726 | [Count Apartment Pairs Within Noise Difference](two-pointers/count-apartment-pairs-within-noise-difference/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 727 | [Count Bin Pairs Within Volume Range](two-pointers/count-bin-pairs-within-volume-range/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 728 | [Count Camera Triples Within Zoom Difference](two-pointers/count-camera-triples-within-zoom-difference/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 729 | [Count Campsite Pairs With Valid Firewood Difference](two-pointers/count-campsite-pairs-with-valid-firewood-difference/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 730 | [Count Compatible Mentor-Mentee Matches](two-pointers/count-compatible-mentor-mentee-matches/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 731 | [Count Compatible Ski Lift Pairs](two-pointers/count-compatible-ski-lift-pairs/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 732 | [Count Concert Duos Within Stage Width](two-pointers/count-concert-duos-within-stage-width/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 733 | [Count Container Pairs Within Fill Difference](two-pointers/count-container-pairs-within-fill-difference/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 734 | [Count Courier Pairs Within Delivery Radius](two-pointers/count-courier-pairs-within-delivery-radius/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 735 | [Count Docking Slot Pairs Within a Time Limit](two-pointers/count-docking-slot-pairs-within-a-time-limit/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 736 | [Count Drone Pairs Within Charging Difference](two-pointers/count-drone-pairs-within-charging-difference/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 737 | [Count Ferry Passenger Pairs Under Seat Limit](two-pointers/count-ferry-passenger-pairs-under-seat-limit/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 738 | [Count Lifeboat Crews Within Capacity](two-pointers/count-lifeboat-crews-within-capacity/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 739 | [Count Music Track Pairs Within Duration Limit](two-pointers/count-music-track-pairs-within-duration-limit/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 740 | [Count Pairs of Packages Within a Weight Gap](two-pointers/count-pairs-of-packages-within-a-weight-gap/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 741 | [Count Pairs of Photos Within Brightness Budget](two-pointers/count-pairs-of-photos-within-brightness-budget/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 742 | [Count Repair Teams Within Arrival Spread](two-pointers/count-repair-teams-within-arrival-spread/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 743 | [Count Rescue Boat Pairs Within Safe Weight Range](two-pointers/count-rescue-boat-pairs-within-safe-weight-range/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 744 | [Count Router Pairs With Coverage Overlap Limit](two-pointers/count-router-pairs-with-coverage-overlap-limit/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 745 | [Count Shelf Pairs With Exact Width Sum](two-pointers/count-shelf-pairs-with-exact-width-sum/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 746 | [Count Team Pairings Within Experience Gap](two-pointers/count-team-pairings-within-experience-gap/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 747 | [Count Valid Song Duos Under Stage Time](two-pointers/count-valid-song-duos-under-stage-time/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 748 | [Count Warehouse Aisle Pairs Within Walking Distance](two-pointers/count-warehouse-aisle-pairs-within-walking-distance/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 749 | [Maximize Completed Drone Deliveries Before Battery Clash](two-pointers/maximize-completed-drone-deliveries-before-battery-clash/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 750 | [Maximize Idle Gap by Closing One Store Interval](two-pointers/maximize-idle-gap-by-closing-one-store-interval/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 751 | [Maximize Scenic Stops Within Fuel Budget](two-pointers/maximize-scenic-stops-within-fuel-budget/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 752 | [Minimum Platform Width for Passing Robots](two-pointers/minimum-platform-width-for-passing-robots/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 753 | [Minimum Rafts to Carry River Hikers](two-pointers/minimum-rafts-to-carry-river-hikers/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 754 | [Pair Dancers for a Narrow Stage](two-pointers/pair-dancers-for-a-narrow-stage/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 755 | [Pair Dishes for a Shared Oven Slot](two-pointers/pair-dishes-for-a-shared-oven-slot/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 756 | [Pair Ferries for Minimum Departure Delay](two-pointers/pair-ferries-for-minimum-departure-delay/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 757 | [Pair Gondolas for Minimum Height Imbalance](two-pointers/pair-gondolas-for-minimum-height-imbalance/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 758 | [Pair Guests for a Tandem Zipline](two-pointers/pair-guests-for-a-tandem-zipline/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 759 | [Pair Lifters for a Moving Truck](two-pointers/pair-lifters-for-a-moving-truck/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 760 | [Shortest Booth Segment Covering All Payment Methods](two-pointers/shortest-booth-segment-covering-all-payment-methods/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 761 | [Shortest Recipe Span Covering All Required Ingredients](two-pointers/shortest-recipe-span-covering-all-required-ingredients/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 762 | [Shortest Snack Line Covering All Allergens](two-pointers/shortest-snack-line-covering-all-allergens/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 763 | [Shortest Sorted Window to Merge Daily Rankings](two-pointers/shortest-sorted-window-to-merge-daily-rankings/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 764 | [Shortest Warehouse Cart Span Covering All Pick Zones](two-pointers/shortest-warehouse-cart-span-covering-all-pick-zones/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 765 | [Squeeze Water Between Walls](two-pointers/squeeze-water-between-walls/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
-| 766 | [Count Ferry Crossings Within Tide Difference](two-pointers/count-ferry-crossings-within-tide-difference/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
-| 767 | [Count Visible Skyline Pairs in a Queue](two-pointers/count-visible-skyline-pairs-in-a-queue/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
-| 768 | [Count WiFi Router Pairs Covering a Hallway](two-pointers/count-wifi-router-pairs-covering-a-hallway/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
-| 769 | [Maximum Artifact Pairings Within Durability Limit](two-pointers/maximum-artifact-pairings-within-durability-limit/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
-| 770 | [Maximum Bookshelf Span With End-Height Budget](two-pointers/maximum-bookshelf-span-with-end-height-budget/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
-| 771 | [Maximum Matched Crates After One Dock Extension](two-pointers/maximum-matched-crates-after-one-dock-extension/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
-| 772 | [Maximum Revenue from Pairing Premium and Standard Seats](two-pointers/maximum-revenue-from-pairing-premium-and-standard-seats/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
-| 773 | [Maximum Scenic Pairing Distance Under Elevation Budget](two-pointers/maximum-scenic-pairing-distance-under-elevation-budget/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
-| 774 | [Minimum Adjacent Swaps to Cluster VIP Seats](two-pointers/minimum-adjacent-swaps-to-cluster-vip-seats/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
-| 775 | [Minimum Escalations to Meet Boat Departure Deadlines](two-pointers/minimum-escalations-to-meet-boat-departure-deadlines/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 695 | [Maximum Delay Between Ancestor and Descendant Checkpoints](trees/maximum-delay-between-ancestor-and-descendant-checkpoints-1796500832/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
+| 696 | [Maximum Root-to-Leaf Budget With One Department Freeze](trees/maximum-root-to-leaf-budget-with-one-department-freeze/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
+| 697 | [Minimum Cameras to Monitor a Facility Tree](trees/minimum-cameras-to-monitor-a-facility-tree/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
+| 698 | [Minimum Relabels to Sort a Binary Tree by Level](trees/minimum-relabels-to-sort-a-binary-tree-by-level/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
+| 699 | [Minimum Signposts to Mark Every Trail Junction](trees/minimum-signposts-to-mark-every-trail-junction/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
+| 700 | [Minimum Swaps to Sort Values Within Each Tree Level](trees/minimum-swaps-to-sort-values-within-each-tree-level/) | [Trees](trees/) | 🟡 Medium | C# · Python · Java |
+| 701 | [Maximum Emergency Detour Sum in a Hazard Tree](trees/maximum-emergency-detour-sum-in-a-hazard-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 702 | [Maximum Encryption Drift Between Ancestor and Descendant Nodes](trees/maximum-encryption-drift-between-ancestor-and-descendant-nodes/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 703 | [Maximum Inherited Budget After One Department Freeze](trees/maximum-inherited-budget-after-one-department-freeze/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 704 | [Maximum Path Score With One Blocked Subtree Bypass](trees/maximum-path-score-with-one-blocked-subtree-bypass/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 705 | [Maximum Recovered Signal by Cutting One Corrupted Branch](trees/maximum-recovered-signal-by-cutting-one-corrupted-branch/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 706 | [Maximum Rollback Gain in a Version Tree](trees/maximum-rollback-gain-in-a-version-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 707 | [Maximum Secure Relay Score in a Permission Tree](trees/maximum-secure-relay-score-in-a-permission-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 708 | [Maximum Secure Routing Score in a Labeled Tree](trees/maximum-secure-routing-score-in-a-labeled-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 709 | [Maximum Toll Collected by Closing One Ancestral Gate](trees/maximum-toll-collected-by-closing-one-ancestral-gate/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 710 | [Minimum Relabels for Heap-Ordered Binary Tree](trees/minimum-relabels-for-heap-ordered-binary-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 711 | [Minimum Relabels to Make Root Paths Increasing](trees/minimum-relabels-to-make-root-paths-increasing/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 712 | [Minimum Relay Upgrades to Stabilize a Signal Tree](trees/minimum-relay-upgrades-to-stabilize-a-signal-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 713 | [Minimum Relays to Seal a Firebreak Tree](trees/minimum-relays-to-seal-a-firebreak-tree/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 714 | [Minimum Relays to Secure Every Root-to-Leaf Route](trees/minimum-relays-to-secure-every-root-to-leaf-route/) | [Trees](trees/) | 🔴 Hard | C# · Python · Java |
+| 715 | [Prefix Replacement Suggestions](tries/prefix-replacement-suggestions/) | [Tries](tries/) | 🟡 Medium | C# · Python · Java |
+| 716 | [Wildcard Query Frequency in Log Stream](tries/wildcard-query-frequency-in-log-stream/) | [Tries](tries/) | 🔴 Hard | C# · Python · Java |
+| 717 | [Count Bookend Pairs Under Shelf Length](two-pointers/count-bookend-pairs-under-shelf-length/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
+| 718 | [Count Page Pairs Within Reading Difference](two-pointers/count-page-pairs-within-reading-difference/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
+| 719 | [Match Guests to Spare Umbrellas](two-pointers/match-guests-to-spare-umbrellas/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
+| 720 | [Pair Contestants for a Canoe Ride](two-pointers/pair-contestants-for-a-canoe-ride/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
+| 721 | [Pair Fruits by Combined Freshness Score](two-pointers/pair-fruits-by-combined-freshness-score/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
+| 722 | [Pair Hikers for a Narrow Bridge](two-pointers/pair-hikers-for-a-narrow-bridge/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
+| 723 | [Pair Kayaks for a Calm River](two-pointers/pair-kayaks-for-a-calm-river/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
+| 724 | [Pair Students for a Tandem Study Desk](two-pointers/pair-students-for-a-tandem-study-desk/) | [Two Pointers](two-pointers/) | 🟢 Easy | C# · Python · Java |
+| 725 | [Closest Badge Pair Across Two Sorted Gates](two-pointers/closest-badge-pair-across-two-sorted-gates/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 726 | [Closest Fare Pair for a Round Trip](two-pointers/closest-fare-pair-for-a-round-trip/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 727 | [Count Apartment Pairs Within Noise Difference](two-pointers/count-apartment-pairs-within-noise-difference/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 728 | [Count Bin Pairs Within Volume Range](two-pointers/count-bin-pairs-within-volume-range/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 729 | [Count Camera Triples Within Zoom Difference](two-pointers/count-camera-triples-within-zoom-difference/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 730 | [Count Campsite Pairs With Valid Firewood Difference](two-pointers/count-campsite-pairs-with-valid-firewood-difference/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 731 | [Count Compatible Mentor-Mentee Matches](two-pointers/count-compatible-mentor-mentee-matches/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 732 | [Count Compatible Ski Lift Pairs](two-pointers/count-compatible-ski-lift-pairs/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 733 | [Count Concert Duos Within Stage Width](two-pointers/count-concert-duos-within-stage-width/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 734 | [Count Container Pairs Within Fill Difference](two-pointers/count-container-pairs-within-fill-difference/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 735 | [Count Courier Pairs Within Delivery Radius](two-pointers/count-courier-pairs-within-delivery-radius/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 736 | [Count Docking Slot Pairs Within a Time Limit](two-pointers/count-docking-slot-pairs-within-a-time-limit/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 737 | [Count Drone Pairs Within Charging Difference](two-pointers/count-drone-pairs-within-charging-difference/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 738 | [Count Ferry Passenger Pairs Under Seat Limit](two-pointers/count-ferry-passenger-pairs-under-seat-limit/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 739 | [Count Lifeboat Crews Within Capacity](two-pointers/count-lifeboat-crews-within-capacity/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 740 | [Count Music Track Pairs Within Duration Limit](two-pointers/count-music-track-pairs-within-duration-limit/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 741 | [Count Pairs of Packages Within a Weight Gap](two-pointers/count-pairs-of-packages-within-a-weight-gap/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 742 | [Count Pairs of Photos Within Brightness Budget](two-pointers/count-pairs-of-photos-within-brightness-budget/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 743 | [Count Repair Teams Within Arrival Spread](two-pointers/count-repair-teams-within-arrival-spread/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 744 | [Count Rescue Boat Pairs Within Safe Weight Range](two-pointers/count-rescue-boat-pairs-within-safe-weight-range/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 745 | [Count Router Pairs With Coverage Overlap Limit](two-pointers/count-router-pairs-with-coverage-overlap-limit/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 746 | [Count Shelf Pairs With Exact Width Sum](two-pointers/count-shelf-pairs-with-exact-width-sum/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 747 | [Count Team Pairings Within Experience Gap](two-pointers/count-team-pairings-within-experience-gap/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 748 | [Count Valid Song Duos Under Stage Time](two-pointers/count-valid-song-duos-under-stage-time/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 749 | [Count Warehouse Aisle Pairs Within Walking Distance](two-pointers/count-warehouse-aisle-pairs-within-walking-distance/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 750 | [Maximize Completed Drone Deliveries Before Battery Clash](two-pointers/maximize-completed-drone-deliveries-before-battery-clash/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 751 | [Maximize Idle Gap by Closing One Store Interval](two-pointers/maximize-idle-gap-by-closing-one-store-interval/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 752 | [Maximize Scenic Stops Within Fuel Budget](two-pointers/maximize-scenic-stops-within-fuel-budget/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 753 | [Minimum Platform Width for Passing Robots](two-pointers/minimum-platform-width-for-passing-robots/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 754 | [Minimum Rafts to Carry River Hikers](two-pointers/minimum-rafts-to-carry-river-hikers/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 755 | [Pair Dancers for a Narrow Stage](two-pointers/pair-dancers-for-a-narrow-stage/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 756 | [Pair Dishes for a Shared Oven Slot](two-pointers/pair-dishes-for-a-shared-oven-slot/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 757 | [Pair Ferries for Minimum Departure Delay](two-pointers/pair-ferries-for-minimum-departure-delay/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 758 | [Pair Gondolas for Minimum Height Imbalance](two-pointers/pair-gondolas-for-minimum-height-imbalance/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 759 | [Pair Guests for a Tandem Zipline](two-pointers/pair-guests-for-a-tandem-zipline/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 760 | [Pair Lifters for a Moving Truck](two-pointers/pair-lifters-for-a-moving-truck/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 761 | [Shortest Booth Segment Covering All Payment Methods](two-pointers/shortest-booth-segment-covering-all-payment-methods/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 762 | [Shortest Recipe Span Covering All Required Ingredients](two-pointers/shortest-recipe-span-covering-all-required-ingredients/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 763 | [Shortest Snack Line Covering All Allergens](two-pointers/shortest-snack-line-covering-all-allergens/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 764 | [Shortest Sorted Window to Merge Daily Rankings](two-pointers/shortest-sorted-window-to-merge-daily-rankings/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 765 | [Shortest Warehouse Cart Span Covering All Pick Zones](two-pointers/shortest-warehouse-cart-span-covering-all-pick-zones/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 766 | [Squeeze Water Between Walls](two-pointers/squeeze-water-between-walls/) | [Two Pointers](two-pointers/) | 🟡 Medium | C# · Python · Java |
+| 767 | [Count Ferry Crossings Within Tide Difference](two-pointers/count-ferry-crossings-within-tide-difference/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 768 | [Count Visible Skyline Pairs in a Queue](two-pointers/count-visible-skyline-pairs-in-a-queue/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 769 | [Count WiFi Router Pairs Covering a Hallway](two-pointers/count-wifi-router-pairs-covering-a-hallway/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 770 | [Maximum Artifact Pairings Within Durability Limit](two-pointers/maximum-artifact-pairings-within-durability-limit/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 771 | [Maximum Bookshelf Span With End-Height Budget](two-pointers/maximum-bookshelf-span-with-end-height-budget/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 772 | [Maximum Matched Crates After One Dock Extension](two-pointers/maximum-matched-crates-after-one-dock-extension/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 773 | [Maximum Revenue from Pairing Premium and Standard Seats](two-pointers/maximum-revenue-from-pairing-premium-and-standard-seats/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 774 | [Maximum Scenic Pairing Distance Under Elevation Budget](two-pointers/maximum-scenic-pairing-distance-under-elevation-budget/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 775 | [Minimum Adjacent Swaps to Cluster VIP Seats](two-pointers/minimum-adjacent-swaps-to-cluster-vip-seats/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 776 | [Minimum Dock Extensions to Load All Crates](two-pointers/minimum-dock-extensions-to-load-all-crates/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
+| 777 | [Minimum Escalations to Meet Boat Departure Deadlines](two-pointers/minimum-escalations-to-meet-boat-departure-deadlines/) | [Two Pointers](two-pointers/) | 🔴 Hard | C# · Python · Java |
 
 ## 📚 Problems by Topic
 
@@ -954,8 +956,9 @@ Each problem folder contains:
 - [Simulate a Cafeteria Tray Stack](stacks-and-queues/simulate-cafeteria-tray-stack/) 🟢 Easy
 - [Flatten Nested Task Queue](stacks-and-queues/flatten-nested-task-queue/) 🟡 Medium
 
-### Trees *(52 problems)*
+### Trees *(53 problems)*
 
+- [Maximum Delay Between Ancestor and Descendant Checkpoints](trees/maximum-delay-between-ancestor-and-descendant-checkpoints-1796500832/) 🟡 Medium
 - [Maximum Encryption Drift Between Ancestor and Descendant Nodes](trees/maximum-encryption-drift-between-ancestor-and-descendant-nodes/) 🔴 Hard
 - [Minimum Relabels for Heap-Ordered Binary Tree](trees/minimum-relabels-for-heap-ordered-binary-tree/) 🔴 Hard
 - [Count Rest Stops With Shaded Children](trees/count-rest-stops-with-shaded-children/) 🟢 Easy
@@ -965,16 +968,16 @@ Each problem folder contains:
 - [Find the Deepest Complete Team Subtree](trees/find-the-deepest-complete-team-subtree/) 🟡 Medium
 - [Count Hallways With Even Door Endpoints](trees/count-hallways-with-even-door-endpoints/) 🟢 Easy
 - [Maximum Toll Collected by Closing One Ancestral Gate](trees/maximum-toll-collected-by-closing-one-ancestral-gate/) 🔴 Hard
-- [Longest Consecutive Approval Chain in an Org Tree](trees/longest-consecutive-approval-chain-in-an-org-tree/) 🟡 Medium
-- *...and 42 more — browse [`trees/`](trees/)*
+- *...and 43 more — browse [`trees/`](trees/)*
 
 ### Tries *(2 problems)*
 
 - [Prefix Replacement Suggestions](tries/prefix-replacement-suggestions/) 🟡 Medium
 - [Wildcard Query Frequency in Log Stream](tries/wildcard-query-frequency-in-log-stream/) 🔴 Hard
 
-### Two Pointers *(60 problems)*
+### Two Pointers *(61 problems)*
 
+- [Minimum Dock Extensions to Load All Crates](two-pointers/minimum-dock-extensions-to-load-all-crates/) 🔴 Hard
 - [Count Campsite Pairs With Valid Firewood Difference](two-pointers/count-campsite-pairs-with-valid-firewood-difference/) 🟡 Medium
 - [Minimum Platform Width for Passing Robots](two-pointers/minimum-platform-width-for-passing-robots/) 🟡 Medium
 - [Closest Fare Pair for a Round Trip](two-pointers/closest-fare-pair-for-a-round-trip/) 🟡 Medium
@@ -984,8 +987,7 @@ Each problem folder contains:
 - [Maximize Scenic Stops Within Fuel Budget](two-pointers/maximize-scenic-stops-within-fuel-budget/) 🟡 Medium
 - [Pair Dancers for a Narrow Stage](two-pointers/pair-dancers-for-a-narrow-stage/) 🟡 Medium
 - [Maximize Idle Gap by Closing One Store Interval](two-pointers/maximize-idle-gap-by-closing-one-store-interval/) 🟡 Medium
-- [Shortest Recipe Span Covering All Required Ingredients](two-pointers/shortest-recipe-span-covering-all-required-ingredients/) 🟡 Medium
-- *...and 50 more — browse [`two-pointers/`](two-pointers/)*
+- *...and 51 more — browse [`two-pointers/`](two-pointers/)*
 
 ---
 
@@ -999,4 +1001,4 @@ The `README.md` also includes a step-by-step algorithm walkthrough and complexit
 
 ---
 
-*Last updated: 2026-12-04 · 775 problems across 15 topics*
+*Last updated: 2026-12-05 · 777 problems across 15 topics*

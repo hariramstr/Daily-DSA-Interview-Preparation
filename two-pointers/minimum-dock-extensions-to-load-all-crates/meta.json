@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Dock Extensions to Load All Crates",
+  "slug": "minimum-dock-extensions-to-load-all-crates",
+  "topic": "Two Pointers",
+  "difficulty": "Hard",
+  "tags": [
+    "Two Pointers",
+    "Greedy",
+    "Dynamic Programming"
+  ],
+  "generatedAt": "2026-12-05T20:00:39.2372306+00:00"
+}

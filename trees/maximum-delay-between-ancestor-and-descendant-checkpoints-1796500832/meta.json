@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Delay Between Ancestor and Descendant Checkpoints",
+  "slug": "maximum-delay-between-ancestor-and-descendant-checkpoints-1796500832",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "DFS",
+    "Recursion"
+  ],
+  "generatedAt": "2026-12-05T20:00:32.2629686+00:00"
+}
