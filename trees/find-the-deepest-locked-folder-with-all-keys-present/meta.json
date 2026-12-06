@@ -1,0 +1,12 @@
+{
+  "title": "Find the Deepest Locked Folder With All Keys Present",
+  "slug": "find-the-deepest-locked-folder-with-all-keys-present",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "DFS",
+    "Postorder"
+  ],
+  "generatedAt": "2026-12-06T20:01:04.1519705+00:00"
+}

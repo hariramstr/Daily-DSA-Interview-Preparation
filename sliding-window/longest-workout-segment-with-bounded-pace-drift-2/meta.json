@@ -1,0 +1,12 @@
+{
+  "title": "Longest Workout Segment With Bounded Pace Drift",
+  "slug": "longest-workout-segment-with-bounded-pace-drift-2",
+  "topic": "Sliding Window",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Monotonic Queue",
+    "Array"
+  ],
+  "generatedAt": "2026-12-06T20:00:56.2720709+00:00"
+}
