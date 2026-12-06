@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Restore a Painted Fence with Color Streak Bonuses",
+  "slug": "minimum-cost-to-restore-a-painted-fence-with-color-streak-bonuses",
+  "topic": "Dynamic Programming",
+  "difficulty": "Medium",
+  "tags": [
+    "dynamic-programming",
+    "array",
+    "state-compression"
+  ],
+  "generatedAt": "2026-12-06T20:00:50.2101508+00:00"
+}
