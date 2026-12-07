@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Schedule Study Topics with Memory Decay",
+  "slug": "minimum-cost-to-schedule-study-topics-with-memory-decay",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "tags": [
+    "Dynamic Programming",
+    "Bitmask",
+    "State Compression"
+  ],
+  "generatedAt": "2026-12-07T20:00:45.2362699+00:00"
+}
