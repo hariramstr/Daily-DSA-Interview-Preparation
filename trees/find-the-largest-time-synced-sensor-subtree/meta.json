@@ -1,0 +1,12 @@
+{
+  "title": "Find the Largest Time-Synced Sensor Subtree",
+  "slug": "find-the-largest-time-synced-sensor-subtree",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "Depth-First Search",
+    "Binary Search Tree"
+  ],
+  "generatedAt": "2026-12-07T20:01:16.2692716+00:00"
+}
