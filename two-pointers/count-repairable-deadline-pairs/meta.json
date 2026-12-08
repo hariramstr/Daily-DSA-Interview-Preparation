@@ -1,0 +1,12 @@
+{
+  "title": "Count Repairable Deadline Pairs",
+  "slug": "count-repairable-deadline-pairs",
+  "topic": "Two Pointers",
+  "difficulty": "Medium",
+  "tags": [
+    "Two Pointers",
+    "Sorting",
+    "Sliding Window"
+  ],
+  "generatedAt": "2026-12-08T20:01:00.1670657+00:00"
+}

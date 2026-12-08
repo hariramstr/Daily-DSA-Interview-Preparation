@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Consecutive Days After Ignoring One Outlier Expense",
+  "slug": "maximum-consecutive-days-after-ignoring-one-outlier-expense",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Monotonic Queue",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-12-08T20:01:08.7766054+00:00"
+}

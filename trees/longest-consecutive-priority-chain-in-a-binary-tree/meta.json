@@ -1,0 +1,12 @@
+{
+  "title": "Longest Consecutive Priority Chain in a Binary Tree",
+  "slug": "longest-consecutive-priority-chain-in-a-binary-tree",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "Depth-First Search",
+    "Dynamic Programming"
+  ],
+  "generatedAt": "2026-12-08T20:00:43.0772429+00:00"
+}

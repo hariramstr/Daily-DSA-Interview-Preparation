@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Downtime to Patch Service Clusters",
+  "slug": "minimum-downtime-to-patch-service-clusters",
+  "topic": "Dynamic Programming",
+  "difficulty": "Medium",
+  "tags": [
+    "dynamic-programming",
+    "array",
+    "partition-dp"
+  ],
+  "generatedAt": "2026-12-08T20:00:54.2911889+00:00"
+}
