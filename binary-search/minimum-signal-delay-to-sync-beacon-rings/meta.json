@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Signal Delay to Sync Beacon Rings",
+  "slug": "minimum-signal-delay-to-sync-beacon-rings",
+  "topic": "Binary Search",
+  "difficulty": "Hard",
+  "tags": [
+    "Binary Search",
+    "Graphs",
+    "Reachability"
+  ],
+  "generatedAt": "2026-12-09T20:00:44.2221889+00:00"
+}
