@@ -1,0 +1,12 @@
+{
+  "title": "Find the Earliest Prefix With Majority Color",
+  "slug": "find-the-earliest-prefix-with-majority-color",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Hash Map",
+    "Frequency Counting"
+  ],
+  "generatedAt": "2026-12-10T20:00:51.1133409+00:00"
+}
