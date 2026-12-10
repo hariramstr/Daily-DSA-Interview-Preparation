@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Removals to Fit a Two-Ended Cargo Ramp",
+  "slug": "minimum-removals-to-fit-a-two-ended-cargo-ramp-2",
+  "topic": "Two Pointers",
+  "difficulty": "Hard",
+  "tags": [
+    "Two Pointers",
+    "Sliding Window",
+    "Monotonic Queue"
+  ],
+  "generatedAt": "2026-12-10T20:00:44.8757718+00:00"
+}

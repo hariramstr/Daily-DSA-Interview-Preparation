@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Schedule App Features with Dependency Delays",
+  "slug": "minimum-cost-to-schedule-app-features-with-dependency-delays",
+  "topic": "Dynamic Programming",
+  "difficulty": "Medium",
+  "tags": [
+    "dynamic-programming",
+    "2d-dp",
+    "scheduling"
+  ],
+  "generatedAt": "2026-12-10T20:01:02.8872112+00:00"
+}
