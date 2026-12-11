@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Score From Picking a Protected Quadruple",
+  "slug": "maximum-score-from-picking-a-protected-quadruple",
+  "topic": "Arrays",
+  "difficulty": "Hard",
+  "tags": [
+    "Arrays",
+    "Dynamic Programming",
+    "Prefix Maximum"
+  ],
+  "generatedAt": "2026-12-11T20:00:41.1289891+00:00"
+}
