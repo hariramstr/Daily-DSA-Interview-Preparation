@@ -1,0 +1,12 @@
+{
+  "title": "Longest Study Session With At Most K Topic Repeats",
+  "slug": "longest-study-session-with-at-most-k-topic-repeats",
+  "topic": "Sliding Window",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-12-11T20:01:03.6283281+00:00"
+}
