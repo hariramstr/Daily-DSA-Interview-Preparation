@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Backup Window Before Battery Drain",
+  "slug": "maximum-backup-window-before-battery-drain",
+  "topic": "Binary Search",
+  "difficulty": "Hard",
+  "tags": [
+    "Binary Search",
+    "Prefix Sum",
+    "Sliding Window"
+  ],
+  "generatedAt": "2026-12-11T20:00:51.1606905+00:00"
+}
