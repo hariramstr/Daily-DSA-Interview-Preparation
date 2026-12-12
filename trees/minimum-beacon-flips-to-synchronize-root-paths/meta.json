@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Beacon Flips to Synchronize Root Paths",
+  "slug": "minimum-beacon-flips-to-synchronize-root-paths",
+  "topic": "Trees",
+  "difficulty": "Hard",
+  "tags": [
+    "Tree DP",
+    "DFS",
+    "Greedy"
+  ],
+  "generatedAt": "2026-12-12T20:00:33.8573001+00:00"
+}

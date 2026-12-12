@@ -1,0 +1,12 @@
+{
+  "title": "Longest Workshop Block With Limited Equipment Types",
+  "slug": "longest-workshop-block-with-limited-equipment-types",
+  "topic": "Sliding Window",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-12-12T20:00:39.6985711+00:00"
+}
