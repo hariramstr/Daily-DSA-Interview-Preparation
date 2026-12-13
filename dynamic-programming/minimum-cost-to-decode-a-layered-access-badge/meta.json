@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Decode a Layered Access Badge",
+  "slug": "minimum-cost-to-decode-a-layered-access-badge",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "tags": [
+    "dynamic-programming",
+    "interval-dp",
+    "string"
+  ],
+  "generatedAt": "2026-12-13T20:00:46.1626489+00:00"
+}
