@@ -1,0 +1,12 @@
+{
+  "title": "Find the Lowest Common Folder With Required File Types",
+  "slug": "find-the-lowest-common-folder-with-required-file-types",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "DFS",
+    "Bitmask"
+  ],
+  "generatedAt": "2026-12-13T20:00:37.6392529+00:00"
+}
