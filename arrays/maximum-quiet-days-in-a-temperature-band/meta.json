@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Quiet Days in a Temperature Band",
+  "slug": "maximum-quiet-days-in-a-temperature-band",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Sliding Window",
+    "Monotonic Queue"
+  ],
+  "generatedAt": "2026-12-13T20:00:52.1170773+00:00"
+}

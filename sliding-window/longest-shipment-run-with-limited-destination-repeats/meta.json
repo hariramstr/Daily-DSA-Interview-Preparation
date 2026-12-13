@@ -1,0 +1,12 @@
+{
+  "title": "Longest Shipment Run With Limited Destination Repeats",
+  "slug": "longest-shipment-run-with-limited-destination-repeats",
+  "topic": "Sliding Window",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-12-13T20:00:58.2223896+00:00"
+}
