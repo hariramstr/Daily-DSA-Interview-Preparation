@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Restore a Corrupted Command Ribbon",
+  "slug": "minimum-cost-to-restore-a-corrupted-command-ribbon",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "tags": [
+    "dynamic-programming",
+    "string",
+    "optimization"
+  ],
+  "generatedAt": "2026-12-14T20:00:59.9113614+00:00"
+}
