@@ -1,0 +1,12 @@
+{
+  "title": "Longest Restock Span Within Shelf Capacity",
+  "slug": "longest-restock-span-within-shelf-capacity",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Sliding Window",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-12-14T20:00:40.5694808+00:00"
+}
