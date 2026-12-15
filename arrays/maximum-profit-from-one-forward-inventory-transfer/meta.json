@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Profit From One Forward Inventory Transfer",
+  "slug": "maximum-profit-from-one-forward-inventory-transfer",
+  "topic": "Arrays",
+  "difficulty": "Hard",
+  "tags": [
+    "Arrays",
+    "Dynamic Programming",
+    "Prefix Sum"
+  ],
+  "generatedAt": "2026-12-15T20:00:53.49153+00:00"
+}
