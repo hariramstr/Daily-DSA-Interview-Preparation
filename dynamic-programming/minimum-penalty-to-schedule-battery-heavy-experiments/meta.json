@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Penalty to Schedule Battery-Heavy Experiments",
+  "slug": "minimum-penalty-to-schedule-battery-heavy-experiments",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "tags": [
+    "dynamic-programming",
+    "prefix-sums",
+    "dp-optimization"
+  ],
+  "generatedAt": "2026-12-16T20:00:47.5321056+00:00"
+}

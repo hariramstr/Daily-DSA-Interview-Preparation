@@ -1,0 +1,12 @@
+{
+  "title": "Longest Lunch Break Within Spending Limit",
+  "slug": "longest-lunch-break-within-spending-limit",
+  "topic": "Sliding Window",
+  "difficulty": "Easy",
+  "tags": [
+    "Sliding Window",
+    "Two Pointers",
+    "Array"
+  ],
+  "generatedAt": "2026-12-16T20:00:59.7845518+00:00"
+}
