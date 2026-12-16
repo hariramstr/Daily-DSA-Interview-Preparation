@@ -1,0 +1,12 @@
+{
+  "title": "Find the Closest Open Gate in a Facility Tree",
+  "slug": "find-the-closest-open-gate-in-a-facility-tree",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "Breadth-First Search",
+    "Graph Transformation"
+  ],
+  "generatedAt": "2026-12-16T20:00:53.5136913+00:00"
+}
