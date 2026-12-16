@@ -1,0 +1,12 @@
+{
+  "title": "Find the Earliest Day a Store Beats Last Week",
+  "slug": "find-the-earliest-day-a-store-beats-last-week",
+  "topic": "Arrays",
+  "difficulty": "Easy",
+  "tags": [
+    "arrays",
+    "linear-scan",
+    "simulation"
+  ],
+  "generatedAt": "2026-12-16T20:01:12.9445424+00:00"
+}
