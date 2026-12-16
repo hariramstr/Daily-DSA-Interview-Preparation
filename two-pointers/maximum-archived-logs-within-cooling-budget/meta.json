@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Archived Logs Within Cooling Budget",
+  "slug": "maximum-archived-logs-within-cooling-budget",
+  "topic": "Two Pointers",
+  "difficulty": "Hard",
+  "tags": [
+    "Two Pointers",
+    "Sliding Window",
+    "Monotonic Queue"
+  ],
+  "generatedAt": "2026-12-16T20:01:08.1652342+00:00"
+}
