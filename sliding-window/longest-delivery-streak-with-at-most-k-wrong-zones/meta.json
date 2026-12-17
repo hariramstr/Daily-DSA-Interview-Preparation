@@ -1,0 +1,12 @@
+{
+  "title": "Longest Delivery Streak With At Most K Wrong Zones",
+  "slug": "longest-delivery-streak-with-at-most-k-wrong-zones",
+  "topic": "Sliding Window",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Frequency Counting"
+  ],
+  "generatedAt": "2026-12-17T20:00:58.5040737+00:00"
+}

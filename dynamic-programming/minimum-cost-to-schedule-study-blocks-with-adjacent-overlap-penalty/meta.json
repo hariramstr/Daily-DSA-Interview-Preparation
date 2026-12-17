@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Schedule Study Blocks with Adjacent Overlap Penalty",
+  "slug": "minimum-cost-to-schedule-study-blocks-with-adjacent-overlap-penalty",
+  "topic": "Dynamic Programming",
+  "difficulty": "Medium",
+  "tags": [
+    "dynamic-programming",
+    "array",
+    "partition-dp"
+  ],
+  "generatedAt": "2026-12-17T20:00:51.3639274+00:00"
+}
