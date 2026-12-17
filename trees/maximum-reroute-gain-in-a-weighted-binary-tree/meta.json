@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Reroute Gain in a Weighted Binary Tree",
+  "slug": "maximum-reroute-gain-in-a-weighted-binary-tree",
+  "topic": "Trees",
+  "difficulty": "Hard",
+  "tags": [
+    "Trees",
+    "Dynamic Programming",
+    "DFS"
+  ],
+  "generatedAt": "2026-12-17T20:01:08.700399+00:00"
+}
