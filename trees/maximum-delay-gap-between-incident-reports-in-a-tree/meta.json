@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Delay Gap Between Incident Reports in a Tree",
+  "slug": "maximum-delay-gap-between-incident-reports-in-a-tree",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "generatedAt": "2026-12-18T20:00:45.6021055+00:00"
+}
