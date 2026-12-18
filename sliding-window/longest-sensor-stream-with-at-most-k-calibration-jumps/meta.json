@@ -1,0 +1,12 @@
+{
+  "title": "Longest Sensor Stream With At Most K Calibration Jumps",
+  "slug": "longest-sensor-stream-with-at-most-k-calibration-jumps",
+  "topic": "Sliding Window",
+  "difficulty": "Hard",
+  "tags": [
+    "Sliding Window",
+    "Ordered Set",
+    "Multiset"
+  ],
+  "generatedAt": "2026-12-18T20:00:58.2861429+00:00"
+}
