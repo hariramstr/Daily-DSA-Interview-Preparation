@@ -1,0 +1,12 @@
+{
+  "title": "Longest Study Block With Limited Deadline Violations",
+  "slug": "longest-study-block-with-limited-deadline-violations",
+  "topic": "Sliding Window",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Heap",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-12-19T20:00:34.153488+00:00"
+}
