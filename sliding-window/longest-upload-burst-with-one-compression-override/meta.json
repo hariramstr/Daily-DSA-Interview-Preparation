@@ -1,0 +1,12 @@
+{
+  "title": "Longest Upload Burst With One Compression Override",
+  "slug": "longest-upload-burst-with-one-compression-override",
+  "topic": "Sliding Window",
+  "difficulty": "Hard",
+  "tags": [
+    "Sliding Window",
+    "Monotonic Queue",
+    "Prefix Sum"
+  ],
+  "generatedAt": "2026-12-20T20:00:41.0763769+00:00"
+}
