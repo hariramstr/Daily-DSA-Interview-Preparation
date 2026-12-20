@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Reward from Skipping Adjacent Garden Plots",
+  "slug": "maximum-reward-from-skipping-adjacent-garden-plots",
+  "topic": "Dynamic Programming",
+  "difficulty": "Easy",
+  "tags": [
+    "dynamic-programming",
+    "array",
+    "optimization"
+  ],
+  "generatedAt": "2026-12-20T20:00:51.9339431+00:00"
+}
