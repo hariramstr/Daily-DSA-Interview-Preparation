@@ -1,0 +1,12 @@
+{
+  "title": "Longest Expense Run Within Daily Budget Drift",
+  "slug": "longest-expense-run-within-daily-budget-drift",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Sliding Window",
+    "Monotonic Queue"
+  ],
+  "generatedAt": "2026-12-20T20:00:35.4195291+00:00"
+}
