@@ -1,0 +1,12 @@
+{
+  "title": "Find the Smallest Root Subtree Covering Flagged Devices",
+  "slug": "find-the-smallest-root-subtree-covering-flagged-devices",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "DFS",
+    "Lowest Common Ancestor"
+  ],
+  "generatedAt": "2026-12-20T20:01:07.4897156+00:00"
+}
