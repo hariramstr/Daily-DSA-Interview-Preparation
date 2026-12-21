@@ -1,0 +1,12 @@
+{
+  "title": "Longest Snack Cart Run Within Vegan Limit",
+  "slug": "longest-snack-cart-run-within-vegan-limit",
+  "topic": "Sliding Window",
+  "difficulty": "Easy",
+  "tags": [
+    "Sliding Window",
+    "Two Pointers",
+    "Array"
+  ],
+  "generatedAt": "2026-12-21T20:00:59.2464733+00:00"
+}
