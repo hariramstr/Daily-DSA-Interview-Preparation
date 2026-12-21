@@ -1,0 +1,12 @@
+{
+  "title": "Find the Longest Consecutive Badge Path in a Binary Tree",
+  "slug": "find-the-longest-consecutive-badge-path-in-a-binary-tree",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "generatedAt": "2026-12-21T20:01:05.5972019+00:00"
+}
