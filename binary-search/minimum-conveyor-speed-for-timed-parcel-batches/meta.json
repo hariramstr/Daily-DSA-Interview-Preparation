@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Conveyor Speed for Timed Parcel Batches",
+  "slug": "minimum-conveyor-speed-for-timed-parcel-batches",
+  "topic": "Binary Search",
+  "difficulty": "Medium",
+  "tags": [
+    "Binary Search",
+    "Monotonic Predicate",
+    "Array"
+  ],
+  "generatedAt": "2026-12-21T20:00:38.8067242+00:00"
+}

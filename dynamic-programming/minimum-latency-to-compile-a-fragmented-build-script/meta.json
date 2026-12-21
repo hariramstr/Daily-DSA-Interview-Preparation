@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Latency to Compile a Fragmented Build Script",
+  "slug": "minimum-latency-to-compile-a-fragmented-build-script",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "tags": [
+    "dynamic-programming",
+    "trie",
+    "string-matching"
+  ],
+  "generatedAt": "2026-12-21T20:00:53.8579834+00:00"
+}
