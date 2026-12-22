@@ -1,0 +1,12 @@
+{
+  "title": "Find the First Defective Battery Batch",
+  "slug": "find-the-first-defective-battery-batch",
+  "topic": "Binary Search",
+  "difficulty": "Easy",
+  "tags": [
+    "Binary Search",
+    "Interactive API",
+    "Monotonic Array"
+  ],
+  "generatedAt": "2026-12-22T20:00:54.3798296+00:00"
+}

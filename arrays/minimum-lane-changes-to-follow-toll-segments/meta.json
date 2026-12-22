@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Lane Changes to Follow Toll Segments",
+  "slug": "minimum-lane-changes-to-follow-toll-segments",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Dynamic Programming",
+    "State Transition"
+  ],
+  "generatedAt": "2026-12-22T20:01:09.5982888+00:00"
+}
