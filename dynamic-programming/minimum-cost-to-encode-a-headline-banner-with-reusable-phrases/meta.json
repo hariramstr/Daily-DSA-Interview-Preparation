@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Encode a Headline Banner with Reusable Phrases",
+  "slug": "minimum-cost-to-encode-a-headline-banner-with-reusable-phrases",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "tags": [
+    "dynamic-programming",
+    "trie",
+    "string-matching"
+  ],
+  "generatedAt": "2026-12-22T20:00:41.2566466+00:00"
+}
