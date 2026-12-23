@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Tokens to Unlock a Level Sequence",
+  "slug": "minimum-tokens-to-unlock-a-level-sequence",
+  "topic": "Dynamic Programming",
+  "difficulty": "Medium",
+  "tags": [
+    "dynamic-programming",
+    "array",
+    "optimization"
+  ],
+  "generatedAt": "2026-12-23T20:01:18.065164+00:00"
+}

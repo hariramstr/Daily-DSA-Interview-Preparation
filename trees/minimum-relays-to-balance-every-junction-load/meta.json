@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Relays to Balance Every Junction Load",
+  "slug": "minimum-relays-to-balance-every-junction-load",
+  "topic": "Trees",
+  "difficulty": "Hard",
+  "tags": [
+    "Trees",
+    "DFS",
+    "Postorder Traversal"
+  ],
+  "generatedAt": "2026-12-23T20:00:55.3857449+00:00"
+}
