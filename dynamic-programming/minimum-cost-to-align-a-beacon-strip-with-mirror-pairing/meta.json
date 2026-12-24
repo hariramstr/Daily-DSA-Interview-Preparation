@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Align a Beacon Strip With Mirror Pairing",
+  "slug": "minimum-cost-to-align-a-beacon-strip-with-mirror-pairing",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "tags": [
+    "dynamic-programming",
+    "string",
+    "interval-dp"
+  ],
+  "generatedAt": "2026-12-24T20:00:40.7678936+00:00"
+}
