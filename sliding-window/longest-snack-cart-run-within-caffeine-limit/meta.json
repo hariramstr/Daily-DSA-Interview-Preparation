@@ -1,0 +1,12 @@
+{
+  "title": "Longest Snack Cart Run Within Caffeine Limit",
+  "slug": "longest-snack-cart-run-within-caffeine-limit",
+  "topic": "Sliding Window",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Array",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-12-25T20:00:48.9521196+00:00"
+}
