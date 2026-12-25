@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Profit From One Delayed Sell Window",
+  "slug": "maximum-profit-from-one-delayed-sell-window",
+  "topic": "Arrays",
+  "difficulty": "Hard",
+  "tags": [
+    "Arrays",
+    "Prefix Minimum",
+    "Greedy"
+  ],
+  "generatedAt": "2026-12-25T20:00:36.2672877+00:00"
+}
