@@ -1,0 +1,12 @@
+{
+  "title": "Find the Deepest Node Whose Subtree Fits a Height Budget",
+  "slug": "find-the-deepest-node-whose-subtree-fits-a-height-budget",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "DFS",
+    "Postorder Traversal"
+  ],
+  "generatedAt": "2026-12-25T20:01:10.2220717+00:00"
+}
