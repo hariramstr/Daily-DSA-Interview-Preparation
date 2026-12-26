@@ -1,0 +1,12 @@
+{
+  "title": "Find the Narrowest Level Span Covering All Priority Labels",
+  "slug": "find-the-narrowest-level-span-covering-all-priority-labels",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "Breadth-First Search",
+    "Sliding Window"
+  ],
+  "generatedAt": "2026-12-26T20:00:30.3793583+00:00"
+}
