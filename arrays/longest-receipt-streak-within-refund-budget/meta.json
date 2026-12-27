@@ -1,0 +1,12 @@
+{
+  "title": "Longest Receipt Streak Within Refund Budget",
+  "slug": "longest-receipt-streak-within-refund-budget",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Sliding Window",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-12-27T20:00:52.1775505+00:00"
+}
