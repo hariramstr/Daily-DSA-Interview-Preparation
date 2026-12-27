@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Cost to Reserve Compute Slots With Idle Penalties",
+  "slug": "minimum-cost-to-reserve-compute-slots-with-idle-penalties",
+  "topic": "Dynamic Programming",
+  "difficulty": "Medium",
+  "tags": [
+    "dynamic-programming",
+    "array",
+    "prefix-sum"
+  ],
+  "generatedAt": "2026-12-27T20:00:34.5141086+00:00"
+}
