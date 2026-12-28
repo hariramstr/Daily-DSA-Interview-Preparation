@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Training Points with Topic Cooldown",
+  "slug": "maximum-training-points-with-topic-cooldown",
+  "topic": "Dynamic Programming",
+  "difficulty": "Medium",
+  "tags": [
+    "dynamic-programming",
+    "state-compression",
+    "scheduling"
+  ],
+  "generatedAt": "2026-12-28T20:00:42.4049578+00:00"
+}
