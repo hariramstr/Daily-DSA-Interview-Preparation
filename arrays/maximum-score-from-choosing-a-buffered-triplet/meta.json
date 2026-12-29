@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Score from Choosing a Buffered Triplet",
+  "slug": "maximum-score-from-choosing-a-buffered-triplet",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "tags": [
+    "Arrays",
+    "Prefix Maximum",
+    "Dynamic Programming"
+  ],
+  "generatedAt": "2026-12-29T20:00:54.0531235+00:00"
+}
