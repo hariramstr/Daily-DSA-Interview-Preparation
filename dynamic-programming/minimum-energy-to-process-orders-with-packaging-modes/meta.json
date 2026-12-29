@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Energy to Process Orders with Packaging Modes",
+  "slug": "minimum-energy-to-process-orders-with-packaging-modes",
+  "topic": "Dynamic Programming",
+  "difficulty": "Medium",
+  "tags": [
+    "Dynamic Programming",
+    "Array",
+    "State Transition"
+  ],
+  "generatedAt": "2026-12-29T20:01:12.4506529+00:00"
+}
