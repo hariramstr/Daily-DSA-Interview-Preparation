@@ -1,0 +1,12 @@
+{
+  "title": "Longest Moderation Window With Per-Keyword Strike Limits",
+  "slug": "longest-moderation-window-with-per-keyword-strike-limits",
+  "topic": "Sliding Window",
+  "difficulty": "Hard",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Frequency Counting"
+  ],
+  "generatedAt": "2026-12-29T20:00:59.2423334+00:00"
+}
