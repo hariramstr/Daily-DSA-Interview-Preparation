@@ -1,0 +1,12 @@
+{
+  "title": "Find the Earliest Overloaded Ancestor",
+  "slug": "find-the-earliest-overloaded-ancestor",
+  "topic": "Trees",
+  "difficulty": "Medium",
+  "tags": [
+    "Trees",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "generatedAt": "2026-12-30T20:00:52.4389985+00:00"
+}
