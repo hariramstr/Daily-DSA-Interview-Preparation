@@ -1,0 +1,12 @@
+{
+  "title": "Longest Transit Log With Limited Line Repeats",
+  "slug": "longest-transit-log-with-limited-line-repeats",
+  "topic": "Sliding Window",
+  "difficulty": "Hard",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Two Pointers"
+  ],
+  "generatedAt": "2026-12-30T20:00:40.4793157+00:00"
+}
