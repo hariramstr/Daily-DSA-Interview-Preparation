@@ -1,0 +1,12 @@
+{
+  "title": "Longest Checkout Segment With At Most K Price Overrides",
+  "slug": "longest-checkout-segment-with-at-most-k-price-overrides",
+  "topic": "Sliding Window",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Frequency Counting"
+  ],
+  "generatedAt": "2026-12-31T20:01:06.9831785+00:00"
+}
