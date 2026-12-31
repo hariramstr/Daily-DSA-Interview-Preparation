@@ -1,0 +1,12 @@
+{
+  "title": "Check Whether a Binary Tree Has Uniform Leaf Depth",
+  "slug": "check-whether-a-binary-tree-has-uniform-leaf-depth",
+  "topic": "Trees",
+  "difficulty": "Easy",
+  "tags": [
+    "Trees",
+    "Depth-First Search",
+    "Breadth-First Search"
+  ],
+  "generatedAt": "2026-12-31T20:00:53.7440623+00:00"
+}
