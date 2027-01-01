@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Relabels for Alternating Root-to-Leaf Routes",
+  "slug": "minimum-relabels-for-alternating-root-to-leaf-routes",
+  "topic": "Trees",
+  "difficulty": "Hard",
+  "tags": [
+    "Trees",
+    "Dynamic Programming",
+    "Depth-First Search"
+  ],
+  "generatedAt": "2027-01-01T20:00:46.690994+00:00"
+}
