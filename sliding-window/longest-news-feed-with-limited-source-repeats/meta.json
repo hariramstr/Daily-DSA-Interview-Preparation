@@ -1,0 +1,12 @@
+{
+  "title": "Longest News Feed With Limited Source Repeats",
+  "slug": "longest-news-feed-with-limited-source-repeats",
+  "topic": "Sliding Window",
+  "difficulty": "Medium",
+  "tags": [
+    "Sliding Window",
+    "Hash Map",
+    "Frequency Counting"
+  ],
+  "generatedAt": "2027-01-01T20:01:03.9812851+00:00"
+}

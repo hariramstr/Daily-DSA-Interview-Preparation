@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Score From Choosing a Buffered Quadruple",
+  "slug": "maximum-score-from-choosing-a-buffered-quadruple",
+  "topic": "Arrays",
+  "difficulty": "Hard",
+  "tags": [
+    "Arrays",
+    "Dynamic Programming",
+    "Prefix Maximum"
+  ],
+  "generatedAt": "2027-01-01T20:00:39.2865248+00:00"
+}
